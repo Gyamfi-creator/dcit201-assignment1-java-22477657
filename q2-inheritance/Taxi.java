@@ -11,7 +11,6 @@ public class Taxi extends Vehicle {
                 boolean airConditioned) {
 
         super(reg, 4, baseFare);
-
         this.airConditioned = airConditioned;
     }
 
