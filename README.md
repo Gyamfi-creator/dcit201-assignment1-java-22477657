@@ -9,9 +9,8 @@
 **Student Name:** Gyamfi Justice Yeboah  
 **Student ID:** 22477657  
 **Course Code:** DCIT 201  
-**Lecturer:** Mr. Paul Ammah
 
-**GitHub Repository:** [INSERT YOUR PUBLIC GITHUB REPOSITORY URL]
+**GitHub Repository:** [https://github.com/Gyamfi-creator/dcit201-assignment1-java-22477657]
 
 ## Project Overview
 
