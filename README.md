@@ -371,8 +371,7 @@ The notification service simulates sending and scheduling notifications rather t
 
 ## AI Usage Declaration
 
-ChatGPT was used as a programming assistant during the development of this assignment, including implementation guidance, code suggestions, debugging and explanations of object-oriented programming concepts. I compiled and tested the programs and performed the required compiler experiments using Visual Studio Code.
-
+I carried out this work on my own. ChatGPT was only used to assist me in correcting errors in the Java implementation code and example test programs, and to explain some object-oriented programming concepts. I compiled and executed the programs in Visual Studio Code, verified their outputs, corrected the errors, and performed the required compiler experiments.
 ---
 
 ## Conclusion

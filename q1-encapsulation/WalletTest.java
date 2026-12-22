@@ -1,5 +1,5 @@
 // Name: Gyamfi Justice Yeboah
-// Student ID: YOUR_STUDENT_ID
+// Student ID: 22477657
 // Question 1: Encapsulation
 
 public class WalletTest {
